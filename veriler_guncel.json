@@ -1,0 +1,894 @@
+[
+    {
+        "üniversite": "Koç Üniversitesi (İstanbul) (Vakıf) (Burslu)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "16/16",
+        "taban_puan": "552,72452",
+        "başarı_sırası": "137",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İhsan Doğramacı Bilkent Üniversitesi (Ankara) (Burslu) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "42/42",
+        "taban_puan": "549,81483",
+        "başarı_sırası": "246",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Orta Doğu Teknik Üniversitesi (Ankara) (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "105/105",
+        "taban_puan": "544,8625",
+        "başarı_sırası": "729",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Boğaziçi Üniversitesi (İstanbul) (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "100/100",
+        "taban_puan": "544,50335",
+        "başarı_sırası": "776",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Teknik Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "100/100",
+        "taban_puan": "542,06013",
+        "başarı_sırası": "1144",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Tobb Ekonomi Ve Teknoloji Üniversitesi (Ankara) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "13/13",
+        "taban_puan": "539,92305",
+        "başarı_sırası": "1539",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Özyeğin Üniversitesi (İstanbul)(Burslu) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "9/9",
+        "taban_puan": "539,80868",
+        "başarı_sırası": "1561",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Galatasaray Üniversitesi (İstanbul) (Devlet)",
+        "program": "Bilgisayar Mühendisliği (Fransızca)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "30/30",
+        "taban_puan": "532,57748",
+        "başarı_sırası": "3338",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Hacettepe Üniversitesi (Ankara) (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "115/115",
+        "taban_puan": "532,42525",
+        "başarı_sırası": "3380",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Yeditepe Üniversitesi (İstanbul) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "13/13",
+        "taban_puan": "531,39539",
+        "başarı_sırası": "3668",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Bahçeşehir Üniversitesi (İstanbul) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "13/13",
+        "taban_puan": "527,84139",
+        "başarı_sırası": "4842",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Yıldız Teknik Üniversitesi (İstanbul) (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "110/110",
+        "taban_puan": "527,29304",
+        "başarı_sırası": "5032",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Türk-Alman Üniversitesi (İstanbul) (Devlet)",
+        "program": "Bilgisayar Mühendisliği (Almanca)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "50/50",
+        "taban_puan": "526,09257",
+        "başarı_sırası": "5468",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Marmara Üniversitesi (İstanbul) (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "80/80",
+        "taban_puan": "521,30295",
+        "başarı_sırası": "7388",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İzmir Yüksek Teknoloji Enstitüsü (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "90/90",
+        "taban_puan": "518,96186",
+        "başarı_sırası": "8377",
+        "bölge": "Ege"
+    },
+    {
+        "üniversite": "Gebze Teknik Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "90/90",
+        "taban_puan": "515,97355",
+        "başarı_sırası": "9747",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Medipol Üniversitesi (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "10/10",
+        "taban_puan": "515,96165",
+        "başarı_sırası": "9753",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Ankara Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "75/75",
+        "taban_puan": "514,64455",
+        "başarı_sırası": "10405",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Mef Üniversitesi (İstanbul)(Burslu) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "10/10",
+        "taban_puan": "513,50562",
+        "başarı_sırası": "10952",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Bilgi Üniversitesi (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "12/12",
+        "taban_puan": "512,17142",
+        "başarı_sırası": "11604",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Ege Üniversitesi (İzmir) (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "115/115",
+        "taban_puan": "512,12592",
+        "başarı_sırası": "11628",
+        "bölge": "Ege"
+    },
+    {
+        "üniversite": "Kadir Has Üniversitesi (İstanbul) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "11/11",
+        "taban_puan": "511,12583",
+        "başarı_sırası": "12147",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Çankaya Üniversitesi (Ankara) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "12/12",
+        "taban_puan": "510,664",
+        "başarı_sırası": "12385",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Başkent Üniversitesi (Ankara) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "6/6",
+        "taban_puan": "509,90736",
+        "başarı_sırası": "12782",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Dokuz Eylül Üniversitesi (İzmir) (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "90/90",
+        "taban_puan": "507,33321",
+        "başarı_sırası": "14242",
+        "bölge": "Ege"
+    },
+    {
+        "üniversite": "İstanbul Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "30/30",
+        "taban_puan": "506,97637",
+        "başarı_sırası": "14434",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Gazi Üniversitesi (Ankara) (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "90/90",
+        "taban_puan": "504,44882",
+        "başarı_sırası": "15941",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Acıbadem Mehmet Ali Aydınlar Üniversitesi (İstanbul) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "8/8",
+        "taban_puan": "504,07849",
+        "başarı_sırası": "16167",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Eskişehir Teknik Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "90/90",
+        "taban_puan": "500,22614",
+        "başarı_sırası": "18493",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Marmara Üniversitesi (İstanbul) (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "60/60",
+        "taban_puan": "498,71443",
+        "başarı_sırası": "19426",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Ankara Medipol Üniversitesi (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "8/8",
+        "taban_puan": "498,57014",
+        "başarı_sırası": "19522",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Ankara Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "80/80",
+        "taban_puan": "496,43475",
+        "başarı_sırası": "20937",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Başkent Üniversitesi (Ankara) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "12/12",
+        "taban_puan": "494,91934",
+        "başarı_sırası": "21930",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Maltepe Üniversitesi (İstanbul) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "9/9",
+        "taban_puan": "494,69394",
+        "başarı_sırası": "22076",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Aydın Üniversitesi (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "12/12",
+        "taban_puan": "493,88064",
+        "başarı_sırası": "22611",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Akdeniz Üniversitesi (Antalya) (Devlet)",
+        "program": "Bilgisayar Mühendisliği (İngilizce)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "75/75",
+        "taban_puan": "491,23825",
+        "başarı_sırası": "24381",
+        "bölge": "Akdeniz"
+    },
+    {
+        "üniversite": "İstanbul Beykent Üniversitesi (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "10/10",
+        "taban_puan": "481,42929",
+        "başarı_sırası": "31487",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Kocaeli Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "90/90",
+        "taban_puan": "480,93701",
+        "başarı_sırası": "31866",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Haliç Üniversitesi (İstanbul)(Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "10/10",
+        "taban_puan": "470,9749",
+        "başarı_sırası": "39783",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Üsküdar Üniversitesi (İstanbul) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "12/12",
+        "taban_puan": "469,42209",
+        "başarı_sırası": "41055",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Doğuş Üniversitesi (İstanbul) (Burslu)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "14/14",
+        "taban_puan": "467,80233",
+        "başarı_sırası": "42433",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Bursa Teknik Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "85/85",
+        "taban_puan": "466,37365",
+        "başarı_sırası": "43648",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Başkent Üniversitesi (Ankara)%50 İndirimli) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "33/33",
+        "taban_puan": "457,47101",
+        "başarı_sırası": "51434",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "İzmir Ekonomi Üniversitesi%50 İndirimli) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "68/68",
+        "taban_puan": "449,27966",
+        "başarı_sırası": "58869",
+        "bölge": "Ege"
+    },
+    {
+        "üniversite": "Çankaya Üniversitesi (Ankara) %50 İndirimli)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "76/76",
+        "taban_puan": "443,98716",
+        "başarı_sırası": "63755",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Yaşar Üniversitesi (İzmir)%50 İndirimli (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "60/60",
+        "taban_puan": "427,42732",
+        "başarı_sırası": "79831",
+        "bölge": "Ege"
+    },
+    {
+        "üniversite": "Mef Üniversitesi (İstanbul) %50 İndirimli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "57/57",
+        "taban_puan": "415,01951",
+        "başarı_sırası": "93257",
+        "bölge": "Marmara"
+    },
+  
+    {
+        "üniversite": "İstanbul Bilgi Üniversitesi %50 İndirimli)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "67/67",
+        "taban_puan": "414,28936",
+        "başarı_sırası": "94051",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Kayseri Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "70/70",
+        "taban_puan": "413,09701",
+        "başarı_sırası": "95349",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Işık Üniversitesi (İstanbul)%50 İndirimli) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "12/12",
+        "taban_puan": "408,55696",
+        "başarı_sırası": "100391",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Ticaret Üniversitesi %50 İndirimli) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "51/51",
+        "taban_puan": "408,54589",
+        "başarı_sırası": "100404",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Haliç Üniversitesi (İstanbul) %50 İndirimli)(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "68/68",
+        "taban_puan": "399,21702",
+        "başarı_sırası": "111643",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Başkent Üniversitesi %25 İndirimli)(Ankara) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%25 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "67/67",
+        "taban_puan": "398,58313",
+        "başarı_sırası": "112436",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Fatih Sultan Mehmet Vakıf Üniversitesi %50 İndirimli(İstanbul) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "40/40",
+        "taban_puan": "397,18831",
+        "başarı_sırası": "114236",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Türk Hava Kurumu Üniversitesi %50 İndirimli (Ankara) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "62/62",
+        "taban_puan": "395,91252",
+        "başarı_sırası": "115865",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Antalya Bilim Üniversitesi %50 İndirimli (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "59/59",
+        "taban_puan": "390,15389",
+        "başarı_sırası": "123374",
+        "bölge": "Akdeniz"
+    },
+    {
+        "üniversite": "Kto Karatay Üniversitesi %50 İndirimli(Konya) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "38/38",
+        "taban_puan": "376,03496",
+        "başarı_sırası": "143409",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Ankara Bilim Üniversitesi %50 İndirimli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "44/44",
+        "taban_puan": "375,56726",
+        "başarı_sırası": "144134",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Hasan Kalyoncu Üniversitesi (%50 İndirimliGaziantep) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "22/22",
+        "taban_puan": "373,33075",
+        "başarı_sırası": "147608",
+        "bölge": "Güneydoğu Anadolu"
+    },
+    {
+        "üniversite": "Biruni Üniversitesi %50 İndirimli(İstanbul) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "51/51",
+        "taban_puan": "371,12553",
+        "başarı_sırası": "151056",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Doğu Akdeniz Üniversitesi %50 İndirimli(Kktc-Gazimağusa) (Kktc)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "14/14",
+        "taban_puan": "364,7068",
+        "başarı_sırası": "161623",
+        "bölge": "Akdeniz"
+    },
+    {
+        "üniversite": "Atılım Üniversitesi (Ankara) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%25 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "65/65",
+        "taban_puan": "364,16164",
+        "başarı_sırası": "162560",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "İstinye Üniversitesi %50 İndirimli(İstanbul) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "59/59",
+        "taban_puan": "361,88416",
+        "başarı_sırası": "166509",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Nişantaşı Üniversitesi %50 İndirimli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "58/58",
+        "taban_puan": "349,66486",
+        "başarı_sırası": "189453",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Atlas Üniversitesi %50 İndirimli (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "34/34",
+        "taban_puan": "338,35677",
+        "başarı_sırası": "213738",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Topkapı Üniversitesi %50 İndirimli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "51/51",
+        "taban_puan": "335,78339",
+        "başarı_sırası": "219832",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Fenerbahçe Üniversitesi %50 İndirimli(İstanbul) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "40/40",
+        "taban_puan": "330,69852",
+        "başarı_sırası": "232297",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Gedik Üniversitesi %50 İndirimli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "44/44",
+        "taban_puan": "326,62538",
+        "başarı_sırası": "242802",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Topkapı Üniversitesi %50 İndirimli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "51/51",
+        "taban_puan": "324,97738",
+        "başarı_sırası": "247300",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Avrasya Üniversitesi %50 İndirimli (Trabzon) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "17/17",
+        "taban_puan": "323,95375",
+        "başarı_sırası": "250094",
+        "bölge": "Karadeniz"
+    },
+    {
+        "üniversite": "Kıbrıs İlim Üniversitesi (Kktc-Girne) (Kktc)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Burslu)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "3/3",
+        "taban_puan": "321,09247",
+        "başarı_sırası": "258031",
+        "bölge": "Akdeniz"
+    },
+    {
+        "üniversite": "Siirt Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "50/52",
+        "taban_puan": "320,70983",
+        "başarı_sırası": "259136",
+        "bölge": "Güneydoğu Anadolu"
+    },
+    {
+        "üniversite": "Alanya Üniversitesi %50 İndirimli(Antalya) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "21/21",
+        "taban_puan": "319,89243",
+        "başarı_sırası": "261495",
+        "bölge": "Akdeniz"
+    },
+    {
+        "üniversite": "Hasan Kalyoncu Üniversitesi (Gaziantep) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "20/20",
+        "taban_puan": "319,81108",
+        "başarı_sırası": "261730",
+        "bölge": "Güneydoğu Anadolu"
+    },
+    {
+        "üniversite": "Altınbaş Üniversitesi %50 İndirimli(İstanbul) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "64/36",
+        "taban_puan": "319,71372",
+        "başarı_sırası": "262011",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Bahçeşehir Kıbrıs Üniversitesi  %50 İndirimli(Kktc-Lefkoşa) (Kktc)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "21/2",
+        "taban_puan": "319,63289",
+        "başarı_sırası": "262245",
+        "bölge": "Akdeniz"
+    },
+    {
+        "üniversite": "İstanbul Beykent Üniversitesi %50 İndirimli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "68/68",
+        "taban_puan": "319,461",
+        "başarı_sırası": "262741",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Doğuş Üniversitesi (İstanbul) %50 İndirimli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "94/94",
+        "taban_puan": "319,21824",
+        "başarı_sırası": "263442",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Lefke Avrupa Üniversitesi %50 İndirimli(Kktc-Lefke) (Kktc)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "20/20",
+        "taban_puan": "317,13613",
+        "başarı_sırası": "269711",
+        "bölge": "Akdeniz"
+    },
+    {
+        "üniversite": "Iğdır Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "50/52",
+        "taban_puan": "316,8448",
+        "başarı_sırası": "270592",
+        "bölge": "Doğu Anadolu"
+    },
+    {
+        "üniversite": "Mudanya Üniversitesi %50 İndirimli (Bursa) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "24/24",
+        "taban_puan": "316,20137",
+        "başarı_sırası": "272538",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Arel Üniversitesi %50 İndirimli (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "42/42",
+        "taban_puan": "316,14874",
+        "başarı_sırası": "272697",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Ardahan Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "50/52",
+        "taban_puan": "313,87948",
+        "başarı_sırası": "279622",
+        "bölge": "Doğu Anadolu"
+    },
+    {
+        "üniversite": "Yakın Doğu Üniversitesi %50 İndirimli(Kktc-Lefkoşa) (Kktc)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "23/23",
+        "taban_puan": "312,99162",
+        "başarı_sırası": "282376",
+        "bölge": "Akdeniz"
+    },
+    {
+        "üniversite": "İstanbul Arel Üniversitesi %50 İndirimli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "39/39",
+        "taban_puan": "311,00115",
+        "başarı_sırası": "288756",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Mudanya Üniversitesi Ücretli (Bursa) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "8/1",
+        "taban_puan": "310,5419",
+        "başarı_sırası": "290243",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Beykent Üniversitesi %50 İndirimli (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "76/76",
+        "taban_puan": "310,34003",
+        "başarı_sırası": "290897",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Konya Gıda Ve Tarım Üniversitesi Ücretli (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "8/2",
+        "taban_puan": "310,06626",
+        "başarı_sırası": "291787",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Ankara Bilim Üniversitesi Ücretli (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "14/7",
+        "taban_puan": "309,24909",
+        "başarı_sırası": "294560",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "İstanbul Gelişim Üniversitesi (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%25 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "38/10",
+        "taban_puan": "309,17844",
+        "başarı_sırası": "294800",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Gelişim Üniversitesi Ücretli (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "34/6",
+        "taban_puan": "308,82779",
+        "başarı_sırası": "295994",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Esenyurt Üniversitesi (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "34/32",
+        "taban_puan": "308,39375",
+        "başarı_sırası": "297472",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Ostim Teknik Üniversitesi  Ücretli(Ankara) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "4/2",
+        "taban_puan": "308,3072",
+        "başarı_sırası": "297766",
+        "bölge": "İç Anadolu"
+    },
+    {
+        "üniversite": "Girne Amerikan Üniversitesi Ücretli(Kktc-Girne) (Kktc)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "11/2",
+        "taban_puan": "308,17771",
+        "başarı_sırası": "298207",
+        "bölge": "Akdeniz"
+    },
+    {
+        "üniversite": "Maltepe Üniversitesi Ücretli(İstanbul) (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (İngilizce) (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "46/12",
+        "taban_puan": "308,02774",
+        "başarı_sırası": "298718",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Rumeli Üniversitesi (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (%50 İndirimli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "38/38",
+        "taban_puan": "307,9403",
+        "başarı_sırası": "299021",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "İstanbul Arel Üniversitesi Ücretli (Vakıf)",
+        "program": "Bilgisayar Mühendisliği (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "8/2",
+        "taban_puan": "307,89173",
+        "başarı_sırası": "299192",
+        "bölge": "Marmara"
+    },
+    {
+        "üniversite": "Şırnak Üniversitesi (Devlet)",
+        "program": "Bilgisayar Mühendisliği",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "40/36",
+        "taban_puan": "307,83797",
+        "başarı_sırası": "299381",
+        "bölge": "Güneydoğu Anadolu"
+    },
+    {
+        "üniversite": "İstanbul Gelişim Üniversitesi  Ücretli(Vakıf)",
+        "program": "Bilgisayar Mühendisliği (Ücretli)",
+        "yerleşen_türü": "SAY",
+        "kontenjan": "39/2",
+        "taban_puan": "307,81977",
+        "başarı_sırası": "299445",
+        "bölge": "Marmara"
+    }
+]
